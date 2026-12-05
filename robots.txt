@@ -1,5 +1,0 @@
-
-User-agent: *
-Allow: /
-
-Sitemap: https://samar-agshikar.github.io/sitemap.xml
