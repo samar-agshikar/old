@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Samar Agshikar — Student, software developer, and builder in Ahmedabad, India. Creator of THE 1 and KerniqOS." />
+  <meta name="theme-color" content="#090b0f" />
+  <meta property="og:title" content="Samar Agshikar — Building Beyond Limits" />
+  <meta property="og:description" content="Personal portfolio of Samar Agshikar — creator of THE 1, founder of KerniqOS, and student builder bridging Germany and India." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://samar-agshikar.github.io/" />
+  <title>Samar Agshikar — Building Beyond Limits</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23090b0f'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%232f6bff' stroke-width='4'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='22' fill='%23f5f4f0'%3ESA%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Mona+Sans:ital,wdth,wght@0,75..125,300..800;1,75..125,300..800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Custom Cursor (Desktop Pointer-Fine Only) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true">
+    <span class="cursor-label" id="cursorLabel"></span>
+  </div>
+
+  <!-- Reading Progress -->
+  <div class="scroll-rail" aria-hidden="true">
+    <div class="scroll-rail-fill" id="scrollRailFill"></div>
+  </div>
+
+  <!-- Floating Liquid Glass Header -->
+  <header class="site-header" id="siteHeader" data-header-theme="dark">
+    <div class="header-pill glass-surface">
+      <a href="#index" class="brand-link" data-magnetic aria-label="Samar Agshikar — Back to top">
+        <span class="brand-avatar">
+          <img
+            src="assets/images/portrait.webp"
+            alt="Portrait of Samar Agshikar"
+            width="36"
+            height="36"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+          />
+          <span class="brand-avatar-fallback" aria-hidden="true">SA</span>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">Samar Agshikar</span>
+          <span class="brand-chapter mono" id="activeChapterIndicator">01 / INDEX</span>
+        </span>
+      </a>
+
+      <nav class="header-quick-nav" aria-label="Primary chapters">
+        <a href="#identity" class="nav-link" data-chapter-link="identity">Identity</a>
+        <a href="#work" class="nav-link" data-chapter-link="work">Work</a>
+        <a href="#disciplines" class="nav-link" data-chapter-link="disciplines">Disciplines</a>
+        <a href="#journey" class="nav-link" data-chapter-link="journey">Journey</a>
+        <a href="#archive" class="nav-link" data-chapter-link="archive">Archive</a>
+        <a href="#lab" class="nav-link" data-chapter-link="lab">Lab</a>
+        <a href="#contact" class="nav-link" data-chapter-link="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn-pill btn-accent header-cta" data-magnetic>
+          <span>Connect</span>
+        </a>
+        <button
+          type="button"
+          class="menu-trigger"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="fullscreenMenu"
+          aria-label="Open full chapter index"
+          data-magnetic
+        >
+          <span class="menu-trigger-text mono">Index</span>
+          <span class="menu-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Fullscreen Liquid Glass Navigation Overlay -->
+  <div
+    class="fullscreen-menu"
+    id="fullscreenMenu"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Site chapter navigation"
+    aria-hidden="true"
+    hidden
+  >
+    <div class="menu-backdrop" id="menuBackdrop"></div>
+    <div class="menu-shell glass-surface">
+      <div class="menu-top">
+        <span class="mono menu-kicker">SAMAR AGSHIKAR — PORTFOLIO INDEX</span>
+        <button type="button" class="menu-close" id="menuClose" aria-label="Close navigation menu" data-magnetic>
+          <span class="mono">ESC</span>
+          <span aria-hidden="true">✕</span>
+        </button>
+      </div>
+
+      <div class="menu-grid">
+        <nav class="menu-chapters" aria-label="All eight chapters">
+          <a href="#index" class="menu-chapter-link" data-menu-link>
+            <span class="mono menu-num">01</span>
+            <span class="menu-title">Index</span>
+            <span class="menu-desc">Opening thesis &amp; live status</span>
+          </a>
+          <a href="#identity" class="menu-chapter-link" data-menu-link>
+            <span class="mono menu-num">02</span>
+            <span class="menu-title">Identity</span>
+            <span class="menu-desc">Germany to India, perspective &amp; craft</span>
+          </a>
+          <a href="#work" class="menu-chapter-link" data-menu-link>
+            <span class="mono menu-num">03</span>
+            <span class="menu-title">Selected Work</span>
+            <span class="menu-desc">THE 1, KerniqOS, Aarambh Gaze &amp; archive</span>
+          </a>
+          <a href="#disciplines" class="menu-chapter-link" data-menu-link>
+            <span class="mono menu-num">04</span>
+            <span class="menu-title">Engineering &amp; Disciplines</span>
+            <span class="menu-desc">Seven fields of study &amp; systems focus</span>
+          </a>
+          <a href="#journey" class="menu-chapter-link" data-menu-link>
+            <span class="mono menu-num">05</span>
+            <span class="menu-title">Journey</span>
+            <span class="menu-desc">Education, leadership &amp; milestones</span>
+          </a>
+          <a href="#archive" class="menu-chapter-link" data-menu-link>
+            <span class="mono menu-num">06</span>
+            <span class="menu-title">Archive</span>
+            <span class="menu-desc">18 certificates, badges &amp; honours</span>
+          </a>
+          <a href="#lab" class="menu-chapter-link" data-menu-link>
+            <span class="mono menu-num">07</span>
+            <span class="menu-title">Engineering Lab</span>
+            <span class="menu-desc">Interactive cognitive &amp; HCI experiments</span>
+          </a>
+          <a href="#contact" class="menu-chapter-link" data-menu-link>
+            <span class="mono menu-num">08</span>
+            <span class="menu-title">Contact</span>
+            <span class="menu-desc">Direct channels &amp; verified links</span>
+          </a>
+        </nav>
+
+        <aside class="menu-aside">
+          <div class="menu-meta-block">
+            <p class="mono meta-label">CURRENTLY</p>
+            <p class="meta-value">Grade 8, Adani International School<br />Ahmedabad, India</p>
+          </div>
+          <div class="menu-meta-block">
+            <p class="mono meta-label">ACTIVE PLATFORMS</p>
+            <ul class="menu-external-list">
+              <li><a href="https://the-1.app/" target="_blank" rel="noopener noreferrer">THE 1 — the-1.app ↗</a></li>
+              <li><a href="https://kerniq.the-1.app/" target="_blank" rel="noopener noreferrer">KerniqOS — kerniq.the-1.app ↗</a></li>
+            </ul>
+          </div>
+          <div class="menu-meta-block">
+            <p class="mono meta-label">PROFILES</p>
+            <ul class="menu-external-list">
+              <li><a href="https://github.com/samar-agshikar" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+              <li><a href="https://linkedin.com/in/samar-agshikar" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+              <li><a href="mailto:info@the-1.app">info@the-1.app</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         01 — INDEX (HERO)
+         ==================================================================== -->
+    <section
+      class="chapter chapter-hero"
+      id="index"
+      data-chapter="01 / INDEX"
+      data-theme="dark"
+      aria-labelledby="hero-heading"
+    >
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="ambient-orb orb-primary"></div>
+        <div class="ambient-orb orb-secondary"></div>
+        <div class="hero-grid-overlay"></div>
+      </div>
+
+      <div class="wrap hero-inner">
+        <div class="hero-meta-bar reveal">
+          <span class="mono chapter-tag">01 — INDEX</span>
+          <span class="mono hero-coords">AHMEDABAD, IN · BILINGUAL EN / DE</span>
+          <span class="status-pill glass-chip">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="mono">THE 1 V3.0 LIVE</span>
+          </span>
+        </div>
+
+        <div class="hero-stage">
+          <div class="hero-editorial">
+            <h1 class="hero-title reveal" id="hero-heading">
+              <span class="title-line">Samar</span>
+              <span class="title-line title-line-italic serif">Agshikar</span>
+            </h1>
+            <p class="hero-lead reveal">
+              Student, software developer, and systems builder designing focused learning tools, AI creation ecosystems, and human-centered interfaces — shaped by foundational years in Germany and school leadership in India.
+            </p>
+            <div class="hero-actions reveal">
+              <a href="#work" class="btn-pill btn-accent" data-magnetic data-cursor-label="EXPLORE">
+                <span>Explore Selected Work</span>
+                <span aria-hidden="true">↓</span>
+              </a>
+              <a href="#archive" class="btn-pill btn-glass glass-chip" data-magnetic data-cursor-label="ARCHIVE">
+                <span>Achievement Archive</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" id="heroParallaxFrame">
+            <figure class="portrait-card glass-surface" data-cursor-label="SAMAR">
+              <div class="portrait-media">
+                <img
+                  src="assets/images/portrait.webp"
+                  alt="Portrait of Samar Agshikar"
+                  width="640"
+                  height="800"
+                  fetchpriority="high"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <div class="portrait-fallback" aria-hidden="true">
+                  <span class="serif">SA</span>
+                  <span class="mono">PORTRAIT ASSET SLOT<br />assets/images/portrait.webp</span>
+                </div>
+              </div>
+              <figcaption class="portrait-caption">
+                <div>
+                  <span class="mono caption-kicker">FOUNDER &amp; BUILDER</span>
+                  <span class="caption-main">THE 1 · KerniqOS</span>
+                </div>
+                <span class="mono caption-badge">ADANI INTL.</span>
+              </figcaption>
+            </figure>
+
+            <div class="hero-hud-card glass-chip">
+              <span class="mono hud-label">FOCUS AREAS</span>
+              <p class="hud-value">AI Systems · Operating Systems · HCI · Product Design</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-footer-strip reveal">
+          <div class="hero-fact">
+            <span class="mono fact-label">SHIPPED</span>
+            <span class="fact-value">THE 1 (V3.0)</span>
+          </div>
+          <div class="hero-fact">
+            <span class="mono fact-label">ECOSYSTEM</span>
+            <span class="fact-value">KerniqOS</span>
+          </div>
+          <div class="hero-fact">
+            <span class="mono fact-label">LEADERSHIP</span>
+            <span class="fact-value">Round Square &amp; Student Council</span>
+          </div>
+          <a href="#identity" class="scroll-cue mono" data-magnetic>
+            <span>Scroll to 02 — Identity</span>
+            <span class="scroll-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02 — IDENTITY (ALABASTER LIGHT SURFACE)
+         ==================================================================== -->
+    <section
+      class="chapter chapter-light"
+      id="identity"
+      data-chapter="02 / IDENTITY"
+      data-theme="light"
+      aria-labelledby="identity-heading"
+    >
+      <div class="wrap">
+        <div class="chapter-header reveal">
+          <span class="mono chapter-tag">02 — IDENTITY</span>
+          <h2 class="chapter-heading" id="identity-heading">
+            Engineering with <span class="serif italic">clarity</span>, building software that earns daily trust.
+          </h2>
+        </div>
+
+        <div class="identity-grid">
+          <div class="identity-narrative reveal">
+            <p class="editorial-dropcap">
+              I am Samar Agshikar, a Grade 8 student at Adani International School in Ahmedabad, India. My approach to computing was shaped early across two cultures — spending my foundational school years in Germany before continuing my education in India.
+            </p>
+            <p>
+              Growing up bilingual in English and German taught me to value structure, precision, and clear communication. Those same habits guide how I design software: stripping away noise so students, developers, and everyday users can think and create without friction.
+            </p>
+            <p>
+              Whether architecting a local-first workspace like <strong>THE 1</strong>, shaping the creation lifecycle behind <strong>KerniqOS</strong>, or exploring assistive gaze-based interfaces with <strong>Aarambh Gaze</strong>, my goal stays consistent — turn ambitious technical curiosity into tangible, usable tools.
+            </p>
+          </div>
+
+          <aside class="identity-dossier reveal" aria-label="Verified profile summary">
+            <dl class="dossier-list">
+              <div class="dossier-row">
+                <dt class="mono">EDUCATION</dt>
+                <dd>Grade 8, Adani International School, Ahmedabad</dd>
+              </div>
+              <div class="dossier-row">
+                <dt class="mono">BACKGROUND</dt>
+                <dd>Foundational school years in Germany; based in India</dd>
+              </div>
+              <div class="dossier-row">
+                <dt class="mono">LANGUAGES</dt>
+                <dd>Bilingual Fluency — English &amp; German (EN / DE)</dd>
+              </div>
+              <div class="dossier-row">
+                <dt class="mono">LEADERSHIP (2026–2027)</dt>
+                <dd>Round Square Ambassador &amp; Student Committee · Student Council &amp; Culture and Events Team</dd>
+              </div>
+              <div class="dossier-row">
+                <dt class="mono">PRIMARY BUILDS</dt>
+                <dd>THE 1 (Creator &amp; Product Architect) · KerniqOS (Founder &amp; Developer)</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03 — SELECTED WORK (INTERACTIVE SHOWCASES)
+         ==================================================================== -->
+    <section
+      class="chapter chapter-dark"
+      id="work"
+      data-chapter="03 / SELECTED WORK"
+      data-theme="dark"
+      aria-labelledby="work-heading"
+    >
+      <div class="wrap">
+        <div class="chapter-header reveal">
+          <span class="mono chapter-tag">03 — SELECTED WORK</span>
+          <div class="chapter-header-row">
+            <h2 class="chapter-heading" id="work-heading">
+              Flagship systems &amp; <span class="serif italic">explorations</span>.
+            </h2>
+            <p class="chapter-subcopy">
+              Inspect live architecture previews across active platforms, assistive concepts, and historical builds.
+            </p>
+          </div>
+        </div>
+
+        <!-- Accessible Project Switcher -->
+        <div class="project-tabs glass-surface reveal" role="tablist" aria-label="Selected projects" id="projectTablist">
+          <button
+            type="button"
+            class="project-tab is-active"
+            role="tab"
+            id="tab-the1"
+            aria-selected="true"
+            aria-controls="panel-the1"
+            data-project-tab="the1"
+          >
+            <span class="mono tab-num">01</span>
+            <span class="tab-name">THE 1</span>
+            <span class="tab-pill pill-live mono">V3.0 LIVE</span>
+          </button>
+          <button
+            type="button"
+            class="project-tab"
+            role="tab"
+            id="tab-kerniq"
+            aria-selected="false"
+            aria-controls="panel-kerniq"
+            tabindex="-1"
+            data-project-tab="kerniq"
+          >
+            <span class="mono tab-num">02</span>
+            <span class="tab-name">KerniqOS</span>
+            <span class="tab-pill pill-active mono">ECOSYSTEM</span>
+          </button>
+          <button
+            type="button"
+            class="project-tab"
+            role="tab"
+            id="tab-gaze"
+            aria-selected="false"
+            aria-controls="panel-gaze"
+            tabindex="-1"
+            data-project-tab="gaze"
+          >
+            <span class="mono tab-num">03</span>
+            <span class="tab-name">Aarambh Gaze</span>
+            <span class="tab-pill pill-concept mono">ASSISTIVE HCI</span>
+          </button>
+          <button
+            type="button"
+            class="project-tab"
+            role="tab"
+            id="tab-cci"
+            aria-selected="false"
+            aria-controls="panel-cci"
+            tabindex="-1"
+            data-project-tab="cci"
+          >
+            <span class="mono tab-num">04</span>
+            <span class="tab-name">College Chances India</span>
+            <span class="tab-pill pill-archived mono">ARCHIVED</span>
+          </button>
+        </div>
+
+        <!-- PANEL 1: THE 1 -->
+        <article
+          class="project-panel is-active"
+          id="panel-the1"
+          role="tabpanel"
+          aria-labelledby="tab-the1"
+        >
+          <div class="project-summary-bar">
+            <div>
+              <span class="mono project-kicker">CREATOR &amp; PRODUCT ARCHITECT · LOCAL-FIRST STUDENT WORKSPACE</span>
+              <h3 class="project-title">THE 1 — Unified AI Learning Workspace</h3>
+              <p class="project-desc">
+                A student workspace and AI-powered learning platform bringing daily planning, structured notes, revision systems, and guided study tools into one cohesive local-first environment.
+              </p>
+            </div>
+            <div class="project-links">
+              <a href="https://the-1.app/" target="_blank" rel="noopener noreferrer" class="btn-pill btn-accent" data-magnetic data-cursor-label="VISIT">
+                <span>Launch the-1.app</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="the1-window glass-surface" aria-label="Interactive THE 1 workspace demonstration">
+            <div class="window-chrome">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="mono window-address">the-1.app / workspace / <strong id="the1CurrentSlug">today</strong></span>
+              <span class="mono window-badge">INTERACTIVE DEMO</span>
+            </div>
+
+            <div class="the1-layout">
+              <div class="the1-sidebar" role="tablist" aria-label="THE 1 workspace modules" id="the1ModuleNav">
+                <!-- Populated by js/showcases.js with all 9 verified modules -->
+              </div>
+              <div class="the1-viewport" id="the1Viewport" aria-live="polite">
+                <!-- Interactive module stage rendered by js/showcases.js -->
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PANEL 2: KERNIQOS -->
+        <article
+          class="project-panel"
+          id="panel-kerniq"
+          role="tabpanel"
+          aria-labelledby="tab-kerniq"
+          hidden
+        >
+          <div class="project-summary-bar">
+            <div>
+              <span class="mono project-kicker">FOUNDER &amp; DEVELOPER · BUILD BEYOND LIMITS</span>
+              <h3 class="project-title">KerniqOS — AI Technology Creation &amp; Launch Ecosystem</h3>
+              <p class="project-desc">
+                An AI-powered technology creation and launch ecosystem spanning idea development, building, testing, integrations, and publishing — with a long-term vision toward a personalised technology ecosystem and operating-system experience.
+              </p>
+            </div>
+            <div class="project-links">
+              <a href="https://kerniq.the-1.app/" target="_blank" rel="noopener noreferrer" class="btn-pill btn-accent" data-magnetic data-cursor-label="VISIT">
+                <span>Explore kerniq.the-1.app</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="kerniq-stage glass-surface">
+            <div class="kerniq-header">
+              <div>
+                <span class="mono kerniq-tagline">TAGLINE: BUILD BEYOND LIMITS.</span>
+                <p class="kerniq-sub">Select a stage to inspect how KerniqOS connects current engineering foundations with its long-term OS direction.</p>
+              </div>
+              <div class="kerniq-legend mono">
+                <span class="legend-item"><i class="dot-active"></i> Active Architecture</span>
+                <span class="legend-item"><i class="dot-vision"></i> Long-Term Vision</span>
+              </div>
+            </div>
+
+            <div class="kerniq-pipeline" id="kerniqPipeline" role="tablist" aria-label="KerniqOS lifecycle stages">
+              <!-- Populated by js/showcases.js -->
+            </div>
+
+            <div class="kerniq-detail-grid" id="kerniqDetail" aria-live="polite">
+              <!-- Populated by js/showcases.js -->
+            </div>
+          </div>
+        </article>
+
+        <!-- PANEL 3: AARAMBH GAZE -->
+        <article
+          class="project-panel"
+          id="panel-gaze"
+          role="tabpanel"
+          aria-labelledby="tab-gaze"
+          hidden
+        >
+          <div class="project-summary-bar">
+            <div>
+              <span class="mono project-kicker">ASSISTIVE HUMAN-COMPUTER INTERACTION CONCEPT</span>
+              <h3 class="project-title">Aarambh Gaze — Hands-Free Communication &amp; Web Control</h3>
+              <p class="project-desc">
+                A webcam-based eye and head-tracking communication and web-control project designed to help people with severe motor disabilities interact with digital environments using gaze direction and dwell selection.
+              </p>
+            </div>
+          </div>
+
+          <div class="gaze-stage glass-surface">
+            <div class="gaze-controls-bar">
+              <div>
+                <span class="mono gaze-label">INTERACTIVE CONCEPT SIMULATOR</span>
+                <p class="gaze-help">Hover or focus any tile for 700ms (or click/press Enter) to simulate dwell-based communication selection.</p>
+              </div>
+              <div class="gaze-readout mono" id="gazeStatus" aria-live="polite">GAZE TARGET: IDLE</div>
+            </div>
+
+            <div class="gaze-workspace">
+              <div class="gaze-grid" id="gazeGrid">
+                <button type="button" class="gaze-tile" data-gaze-phrase="Hello, I would like to speak.">
+                  <span class="mono tile-code">01 / SPEAK</span>
+                  <span class="tile-text">Quick Greeting</span>
+                  <span class="tile-progress" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="gaze-tile" data-gaze-phrase="Please scroll down the page.">
+                  <span class="mono tile-code">02 / WEB</span>
+                  <span class="tile-text">Scroll Page</span>
+                  <span class="tile-progress" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="gaze-tile" data-gaze-phrase="I need assistance right now.">
+                  <span class="mono tile-code">03 / ASSIST</span>
+                  <span class="tile-text">Request Support</span>
+                  <span class="tile-progress" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="gaze-tile" data-gaze-phrase="Open next browser tab.">
+                  <span class="mono tile-code">04 / NAVIGATE</span>
+                  <span class="tile-text">Switch Tab</span>
+                  <span class="tile-progress" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="gaze-tile" data-gaze-phrase="Yes, confirmed.">
+                  <span class="mono tile-code">05 / REPLY</span>
+                  <span class="tile-text">Confirm / Yes</span>
+                  <span class="tile-progress" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="gaze-tile" data-gaze-phrase="Pause gaze tracking.">
+                  <span class="mono tile-code">06 / SAFETY</span>
+                  <span class="tile-text">Pause Tracking</span>
+                  <span class="tile-progress" aria-hidden="true"></span>
+                </button>
+              </div>
+
+              <div class="gaze-output-panel">
+                <span class="mono meta-label">CONCEPTUAL OUTPUT BUFFER</span>
+                <p class="gaze-output-text" id="gazeOutput">Select or dwell on a communication tile to see how gaze-based intent translates into speech or browser commands.</p>
+                <p class="gaze-disclaimer">
+                  <strong>Scope note:</strong> Interactive browser simulation demonstrating dwell-selection mechanics only. Aarambh Gaze is an independent assistive-technology project and does not claim clinical validation or medical certification.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PANEL 4: COLLEGE CHANCES INDIA (ARCHIVED) -->
+        <article
+          class="project-panel"
+          id="panel-cci"
+          role="tabpanel"
+          aria-labelledby="tab-cci"
+          hidden
+        >
+          <div class="archived-showcase glass-surface">
+            <div class="archived-banner">
+              <span class="tab-pill pill-archived mono">NO LONGER IN SERVICE · HISTORICAL PROJECT</span>
+              <span class="mono archived-tag">PRESERVED FOR BUILD HISTORY</span>
+            </div>
+            <h3 class="project-title">College Chances India</h3>
+            <p class="project-desc">
+              An earlier web build created to help Indian students explore college admission pathways across major national entrance examinations including JEE, NEET, and CUET.
+            </p>
+            <div class="archived-grid">
+              <div class="archived-block">
+                <span class="mono meta-label">ORIGINAL FOCUS</span>
+                <p>Structured discovery interface for comparing Indian engineering, medical, and central university entrance pathways.</p>
+              </div>
+              <div class="archived-block">
+                <span class="mono meta-label">CURRENT STATUS</span>
+                <p>Discontinued and no longer in service. Documented here solely as a formative milestone in shipping student-facing software prior to THE 1 and KerniqOS.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04 — ENGINEERING & DISCIPLINES
+         ==================================================================== -->
+    <section
+      class="chapter chapter-dark chapter-elevated"
+      id="disciplines"
+      data-chapter="04 / DISCIPLINES"
+      data-theme="dark"
+      aria-labelledby="disciplines-heading"
+    >
+      <div class="wrap">
+        <div class="chapter-header reveal">
+          <span class="mono chapter-tag">04 — ENGINEERING &amp; DISCIPLINES</span>
+          <h2 class="chapter-heading" id="disciplines-heading">
+            Seven fields shaping how I <span class="serif italic">think</span> and architect systems.
+          </h2>
+        </div>
+
+        <ol class="disciplines-list reveal">
+          <li class="discipline-row">
+            <span class="mono discipline-num">01</span>
+            <h3 class="discipline-name">Artificial Intelligence</h3>
+            <p class="discipline-note">Applied tutoring, adaptive learning workflows, and AI-assisted software creation in THE 1 and KerniqOS.</p>
+          </li>
+          <li class="discipline-row">
+            <span class="mono discipline-num">02</span>
+            <h3 class="discipline-name">Operating Systems</h3>
+            <p class="discipline-note">Exploring desktop environments, Linux OS architecture, and personalised system experiences.</p>
+          </li>
+          <li class="discipline-row">
+            <span class="mono discipline-num">03</span>
+            <h3 class="discipline-name">Software Architecture</h3>
+            <p class="discipline-note">Local-first state management, modular client systems, and resilient multi-module web applications.</p>
+          </li>
+          <li class="discipline-row">
+            <span class="mono discipline-num">04</span>
+            <h3 class="discipline-name">Human-Computer Interaction</h3>
+            <p class="discipline-note">Gesture-driven controls, webcam eye/head tracking concepts, and low-friction interface design.</p>
+          </li>
+          <li class="discipline-row">
+            <span class="mono discipline-num">05</span>
+            <h3 class="discipline-name">Mathematics</h3>
+            <p class="discipline-note">Analytical reasoning backed by SOF Mathematics Olympiad Gold Medal and ASSET Mathematics Gold Distinction (98th %ile).</p>
+          </li>
+          <li class="discipline-row">
+            <span class="mono discipline-num">06</span>
+            <h3 class="discipline-name">Aerospace</h3>
+            <p class="discipline-note">Systems thinking, precision instrumentation, and long-horizon engineering curiosity.</p>
+          </li>
+          <li class="discipline-row">
+            <span class="mono discipline-num">07</span>
+            <h3 class="discipline-name">Product Design</h3>
+            <p class="discipline-note">Typography, interaction hierarchy, and calm workspaces designed for sustained daily focus.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         05 — JOURNEY (ALABASTER LIGHT SURFACE)
+         ==================================================================== -->
+    <section
+      class="chapter chapter-light"
+      id="journey"
+      data-chapter="05 / JOURNEY"
+      data-theme="light"
+      aria-labelledby="journey-heading"
+    >
+      <div class="wrap">
+        <div class="chapter-header reveal">
+          <span class="mono chapter-tag">05 — JOURNEY</span>
+          <h2 class="chapter-heading" id="journey-heading">
+            From foundational years in <span class="serif italic">Germany</span> to building and leading in India.
+          </h2>
+        </div>
+
+        <ol class="timeline reveal">
+          <li class="timeline-item">
+            <div class="timeline-marker">
+              <span class="mono timeline-period">FOUNDATIONAL YEARS</span>
+              <span class="timeline-location">Germany</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Early Schooling &amp; Bilingual Foundation</h3>
+              <p>Completed foundational school years in Germany, developing bilingual fluency in English and German alongside an early appreciation for structured engineering and clear design.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-marker">
+              <span class="mono timeline-period">EDUCATION</span>
+              <span class="timeline-location">Ahmedabad, India</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Adani International School — Grade 8</h3>
+              <p>Continuing academic work in Ahmedabad with honours across mathematics and science — including the SOF Mathematics Olympiad Gold Medal, ASSET Mathematics Gold Distinction (98th percentile), and ASSET Science Silver Distinction (93rd percentile).</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-marker">
+              <span class="mono timeline-period">PRODUCT MILESTONES</span>
+              <span class="timeline-location">Independent Engineering</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Shipping THE 1, Exploring KerniqOS &amp; Aarambh Gaze</h3>
+              <p>Built and archived College Chances India, launched THE 1 through V3.0 as a local-first AI student workspace, founded the KerniqOS creation ecosystem, and explored webcam-based assistive interaction through Aarambh Gaze.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-marker">
+              <span class="mono timeline-period">2026 — 2027</span>
+              <span class="timeline-location">School Leadership</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Round Square Ambassador &amp; Student Council</h3>
+              <p>Serving on the Round Square Ambassador &amp; Student Committee and the Student Council &amp; Culture and Events Team — collaborating on student initiatives, school culture, and international engagement.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         06 — ARCHIVE (18-ITEM FILTERABLE GALLERY + LIGHTBOX)
+         ==================================================================== -->
+    <section
+      class="chapter chapter-dark"
+      id="archive"
+      data-chapter="06 / ARCHIVE"
+      data-theme="dark"
+      aria-labelledby="archive-heading"
+    >
+      <div class="wrap">
+        <div class="chapter-header reveal">
+          <span class="mono chapter-tag">06 — ARCHIVE</span>
+          <div class="chapter-header-row">
+            <h2 class="chapter-heading" id="archive-heading">
+              Certificates, badges &amp; <span class="serif italic">documented</span> milestones.
+            </h2>
+            <p class="chapter-subcopy">
+              All 18 achievement photographs preserved uncropped, paired with verified academic honours and leadership credentials.
+            </p>
+          </div>
+        </div>
+
+        <!-- Verified Core Honours Strip -->
+        <div class="verified-honors-strip reveal" aria-label="Verified core honours">
+          <div class="honor-pill glass-chip">
+            <span class="mono honor-kicker">MATHEMATICS</span>
+            <strong>SOF Olympiad — Gold Medal</strong>
+          </div>
+          <div class="honor-pill glass-chip">
+            <span class="mono honor-kicker">ASSET MATH</span>
+            <strong>Gold Distinction · 98th %ile</strong>
+          </div>
+          <div class="honor-pill glass-chip">
+            <span class="mono honor-kicker">ASSET SCIENCE</span>
+            <strong>Silver Distinction · 93rd %ile</strong>
+          </div>
+          <div class="honor-pill glass-chip">
+            <span class="mono honor-kicker">CERTIFICATION</span>
+            <strong>HubSpot Social Media Marketing</strong>
+          </div>
+          <div class="honor-pill glass-chip">
+            <span class="mono honor-kicker">LANGUAGES</span>
+            <strong>Bilingual Fluency (EN / DE)</strong>
+          </div>
+        </div>
+
+        <!-- Filter & Search Toolbar -->
+        <div class="archive-toolbar glass-surface reveal">
+          <div class="filter-group" role="group" aria-label="Filter archive by category" id="archiveFilters">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (18)</button>
+            <button type="button" class="filter-btn" data-filter="academic" aria-pressed="false">Academic</button>
+            <button type="button" class="filter-btn" data-filter="leadership" aria-pressed="false">Leadership</button>
+            <button type="button" class="filter-btn" data-filter="certification" aria-pressed="false">Certifications</button>
+            <button type="button" class="filter-btn" data-filter="events" aria-pressed="false">Events &amp; Projects</button>
+          </div>
+
+          <div class="archive-search-wrap">
+            <label for="archiveSearch" class="sr-only">Search achievements</label>
+            <input
+              type="search"
+              id="archiveSearch"
+              class="archive-search"
+              placeholder="Search certificates, badges, topics…"
+              autocomplete="off"
+            />
+            <span class="mono archive-count" id="archiveCount" aria-live="polite">18 items</span>
+          </div>
+        </div>
+
+        <!-- 18-Item Archive Grid -->
+        <div class="archive-grid" id="archiveGrid">
+          <!-- Populated dynamically by js/archive-contact.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         07 — ENGINEERING LAB (INTERACTIVE BROWSER DEMONSTRATIONS)
+         ==================================================================== -->
+    <section
+      class="chapter chapter-dark chapter-elevated"
+      id="lab"
+      data-chapter="07 / ENGINEERING LAB"
+      data-theme="dark"
+      aria-labelledby="lab-heading"
+    >
+      <div class="wrap">
+        <div class="chapter-header reveal">
+          <span class="mono chapter-tag">07 — ENGINEERING LAB</span>
+          <div class="chapter-header-row">
+            <h2 class="chapter-heading" id="lab-heading">
+              Interactive <span class="serif italic">models</span> from core engineering interests.
+            </h2>
+            <p class="chapter-subcopy">
+              Live client-side explorations rooted in spaced-repetition memory modeling (THE 1) and dwell-based human-computer interaction (Aarambh Gaze).
+            </p>
+          </div>
+        </div>
+
+        <div class="lab-grid reveal">
+          <!-- Experiment 1: Spaced Repetition Memory Decay Lab -->
+          <section class="lab-card glass-surface" aria-labelledby="lab-srs-title">
+            <div class="lab-card-top">
+              <span class="mono lab-badge">EXPERIMENT 01 · LEARNING SYSTEMS</span>
+              <h3 id="lab-srs-title">Spaced-Repetition Recall Curve</h3>
+              <p class="lab-desc">
+                Adjust memory stability and review intervals to inspect how exponential forgetting ($R = e^{-t/S}$) responds to scheduled active recall.
+              </p>
+            </div>
+
+            <div class="lab-canvas-wrap">
+              <canvas id="srsCanvas" width="560" height="240" aria-label="Interactive spaced repetition retention graph"></canvas>
+            </div>
+
+            <div class="lab-controls">
+              <label class="range-control">
+                <span class="mono">Memory Stability (S): <strong id="srsStabilityVal">4.0</strong> days</span>
+                <input type="range" id="srsStability" min="1" max="12" step="0.5" value="4" />
+              </label>
+              <label class="range-control">
+                <span class="mono">Scheduled Reviews: <strong id="srsReviewsVal">3</strong></span>
+                <input type="range" id="srsReviews" min="0" max="5" step="1" value="3" />
+              </label>
+            </div>
+            <p class="mono lab-readout" id="srsReadout" aria-live="polite">Day 30 estimated recall: —</p>
+          </section>
+
+          <!-- Experiment 2: HCI Dwell Target Tuning -->
+          <section class="lab-card glass-surface" aria-labelledby="lab-hci-title">
+            <div class="lab-card-top">
+              <span class="mono lab-badge">EXPERIMENT 02 · HCI &amp; ACCESSIBILITY</span>
+              <h3 id="lab-hci-title">Dwell-Threshold &amp; Fitts Target Sandbox</h3>
+              <p class="lab-desc">
+                Test how dwell duration and target sizing affect accidental activations versus selection speed in hands-free interfaces.
+              </p>
+            </div>
+
+            <div class="hci-sandbox" id="hciSandbox">
+              <button type="button" class="hci-target" id="hciTarget" aria-label="Dwell test target">
+                <svg class="hci-ring" viewBox="0 0 120 120" aria-hidden="true">
+                  <circle class="hci-ring-bg" cx="60" cy="60" r="52"></circle>
+                  <circle class="hci-ring-fg" id="hciRingFg" cx="60" cy="60" r="52"></circle>
+                </svg>
+                <span class="hci-target-copy">
+                  <span class="mono">HOLD POINTER</span>
+                  <strong id="hciTargetState">READY</strong>
+                </span>
+              </button>
+            </div>
+
+            <div class="lab-controls">
+              <label class="range-control">
+                <span class="mono">Dwell Threshold: <strong id="hciDwellVal">650</strong> ms</span>
+                <input type="range" id="hciDwell" min="250" max="1400" step="50" value="650" />
+              </label>
+              <label class="range-control">
+                <span class="mono">Target Diameter: <strong id="hciSizeVal">128</strong> px</span>
+                <input type="range" id="hciSize" min="88" max="168" step="8" value="128" />
+              </label>
+            </div>
+            <p class="mono lab-readout" id="hciReadout" aria-live="polite">Selections completed: 0</p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         08 — CONTACT
+         ==================================================================== -->
+    <section
+      class="chapter chapter-contact"
+      id="contact"
+      data-chapter="08 / CONTACT"
+      data-theme="dark"
+      aria-labelledby="contact-heading"
+    >
+      <div class="wrap">
+        <div class="contact-card glass-surface reveal">
+          <span class="mono chapter-tag">08 — CONTACT</span>
+          <h2 class="contact-heading" id="contact-heading">
+            Building something <span class="serif italic">ambitious</span>? Let’s talk.
+          </h2>
+          <p class="contact-lead">
+            Open to conversations around student productivity tools, AI software systems, human-computer interaction, and thoughtful collaboration.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:info@the-1.app" class="btn-pill btn-accent" data-magnetic data-cursor-label="EMAIL">
+              <span>info@the-1.app</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button
+              type="button"
+              class="btn-pill btn-glass glass-chip"
+              id="copyEmailBtn"
+              data-email="info@the-1.app"
+              data-magnetic
+              data-cursor-label="COPY"
+            >
+              <span>Copy Email Address</span>
+            </button>
+          </div>
+
+          <div class="contact-links-grid">
+            <a href="https://github.com/samar-agshikar" target="_blank" rel="noopener noreferrer" class="contact-link-tile" data-cursor-label="GITHUB">
+              <span class="mono tile-kicker">CODE</span>
+              <span class="tile-main">github.com/samar-agshikar ↗</span>
+            </a>
+            <a href="https://linkedin.com/in/samar-agshikar" target="_blank" rel="noopener noreferrer" class="contact-link-tile" data-cursor-label="LINKEDIN">
+              <span class="mono tile-kicker">PROFILE</span>
+              <span class="tile-main">linkedin.com/in/samar-agshikar ↗</span>
+            </a>
+            <a href="https://the-1.app/" target="_blank" rel="noopener noreferrer" class="contact-link-tile" data-cursor-label="THE 1">
+              <span class="mono tile-kicker">PLATFORM</span>
+              <span class="tile-main">the-1.app ↗</span>
+            </a>
+            <a href="https://kerniq.the-1.app/" target="_blank" rel="noopener noreferrer" class="contact-link-tile" data-cursor-label="KERNIQ">
+              <span class="mono tile-kicker">ECOSYSTEM</span>
+              <span class="tile-main">kerniq.the-1.app ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <p class="mono">© <span id="footerYear">2026</span> Samar Agshikar · Ahmedabad, India</p>
+          <a href="#index" class="mono back-to-top" data-magnetic>Back to 01 — Index ↑</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Archive Lightbox Modal -->
+  <div
+    class="lightbox"
+    id="archiveLightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+    aria-hidden="true"
+    hidden
+  >
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-shell glass-surface">
+      <div class="lightbox-topbar">
+        <span class="mono lightbox-counter" id="lightboxCounter">01 / 18</span>
+        <div class="lightbox-controls">
+          <button type="button" class="lightbox-btn" id="lightboxPrev" aria-label="Previous achievement">←</button>
+          <button type="button" class="lightbox-btn" id="lightboxNext" aria-label="Next achievement">→</button>
+          <button type="button" class="lightbox-btn" id="lightboxClose" aria-label="Close lightbox">✕</button>
+        </div>
+      </div>
+
+      <figure class="lightbox-figure">
+        <div class="lightbox-media-frame">
+          <img id="lightboxImage" src="" alt="" />
+          <div class="lightbox-missing" id="lightboxMissing" hidden>
+            <span class="mono">ASSET PENDING PLACEMENT</span>
+            <p id="lightboxMissingPath"></p>
+          </div>
+        </div>
+        <figcaption class="lightbox-caption">
+          <div>
+            <span class="mono lightbox-cat" id="lightboxCategory"></span>
+            <h3 id="lightboxTitle"></h3>
+            <p id="lightboxDesc"></p>
+          </div>
+          <span class="mono lightbox-status" id="lightboxStatus"></span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Live Toast Region -->
+  <div class="toast-region" id="toastRegion" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="js/data.js"></script>
+  <script type="module" src="js/cursor-nav.js"></script>
+  <script type="module" src="js/showcases.js"></script>
+  <script type="module" src="js/archive-contact.js"></script>
+</body>
+</html>
